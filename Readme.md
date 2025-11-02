@@ -12,7 +12,7 @@ It still achieves the same learning objectives — showing how multiple threads 
 ├── simple_mt.cpp        # C++ source file (multi-threaded DAXPY)
 ├── simple_mt            # Compiled binary (after running g++)
 ├── screenshots/         # Output screenshots for 1, 2, and 4 threads
-│   ├── run_1_thread.png
+│   ├── run_1_thread.pnggit a
 │   ├── run_2_threads.png
 │   └── run_4_threads.png
 ├── Readme.md            # (this file)
